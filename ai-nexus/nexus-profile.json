@@ -1,0 +1,29 @@
+{
+  "profileId": "nexus-profile",
+  "defaultAssistants": [
+    "compat-assistant",
+    "install-assistant",
+    "log-analyzer"
+  ],
+  "compat-assistant": {
+    "winePreset": "win10",
+    "dxvk": true,
+    "vkd3d": true,
+    "verbSuggest": true,
+    "autoFixEnable": true
+  },
+  "install-assistant": {
+    "selfUpdateCheck": true,
+    "packagePresets": {
+      "Office": ["winetricks corefonts vcrun2019"],
+      "IDE": ["winetricks dotnet48 vcruntime140"],
+      "Browser": ["winetricks chromium"]
+    }
+  },
+  "log-analyzer": {
+    "watchPaths": [
+      "$HOME/.local/share/jonuk/ai-nexus/logs",
+      "$HOME/.xsession-errors"
+    ]
+  }
+}

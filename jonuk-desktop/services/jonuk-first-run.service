@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "[jonuk-first-run] service orchestration"
+"${HOME}/.local/bin/jonuk-first-run.sh" || true
+touch /var/lib/jonuk-first-run.done 2>/dev/null || true

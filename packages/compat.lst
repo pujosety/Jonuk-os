@@ -1,0 +1,5 @@
+# Windows Compatibility Layer Packaging
+Targeted stack for Jonuk OS EXE/MSI runtime.
+- Use wine-staging + winetricks
+- Enable dxvk/vkd3d
+- Keep local bottles under `~/.local/share/jonuk/compat`

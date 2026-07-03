@@ -1,0 +1,33 @@
+rpm? no; dpkg rpm not mandatory on base ubuntu
+direct install:
+kitty
+alacritty
+neovim
+tmux
+fastfetch
+kitty
+gnome-terminal
+xsettingsd
+qt6ct
+pipewire
+bluez
+wireless-tools
+iw
+wpasupplicant
+
+# Boot splash
+plymouth
+plymouth-themes
+fonts-noto
+fonts-firacode
+fonts-noto-color-emoji
+papirus-icon-theme
+
+# Jonuk UI
+ blur + theme stack
+qt6-quick3d
+qt6-quicktimeline
+qt6-quicklayouts
+qt6-multimedia
+qt6-multimedia-widgets
+qt6-multimedia-plugins

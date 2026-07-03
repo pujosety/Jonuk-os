@@ -1,0 +1,8 @@
+set -euo pipefail
+cd "$(pwd)"
+
+mkdir -p config/archives config/bootloader config/package-lists hooks/live config/includes.chroot \
+         config/splash includes.chroot/usr/share/grub/themes/jonuk/images
+
+cp -a livecd/hooks/os-release.hook.chroot hooks/open/live/
+cp -a livecd/hooks/grub-refresh.hook.chroot hooks/open/live/

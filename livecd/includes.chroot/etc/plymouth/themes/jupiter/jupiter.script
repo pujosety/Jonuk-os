@@ -1,0 +1,2 @@
+wallpaper_image = Image("jupiter.png");
+screen_background = ScreenBackground(wallpaper_image);

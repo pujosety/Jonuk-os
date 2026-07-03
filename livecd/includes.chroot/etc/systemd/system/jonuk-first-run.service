@@ -1,0 +1,12 @@
+[Unit]
+Description=Jonuk OS first-run setup
+After=graphical.target
+ConditionPathExists=!/var/lib/jonuk-first-run.done
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/jonuk-first-run.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=graphical.target

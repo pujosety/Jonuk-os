@@ -1,0 +1,13 @@
+Source: jonuk-desktop
+Section: misc
+Priority: optional
+Maintainer: Jonuk OS Authors <team@jonuk-os.dev>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.0
+Homepage: https://jonuk-os.dev
+
+Package: jonuk-desktop
+Architecture: all
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Jonuk OS desktop runtime scaffold
+ Runtime hooks, autostart, session scripts, and wallpaper generator.

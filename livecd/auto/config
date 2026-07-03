@@ -1,0 +1,11 @@
+#!/bin/sh
+# Jonuk OS ISO release name and UUID
+set -e
+
+ISO_NAME="JonukOS-0.1.0-amd64"
+ISO_PUBLISHER="Jonuk OS"
+ISO_VOLUME_NAME="JONUK_OS_0.1.0"
+
+export LB_DISTRIBUTION_DESCRIPTION="Jonuk OS 0.1.0"
+export ISO_VOLUME_ID="${ISO_NAME}"
+export ISO_PUBLISHER_URL="https://jonuk-os.dev"

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+update-grub || true
+grub-install --target=x86_64-pc --recheck /dev/sda 2>/dev/null || true
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=jonukos --recheck 2>/dev/null || true

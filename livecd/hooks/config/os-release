@@ -1,0 +1,7 @@
+ID=jonukos
+NAME="Jonuk OS"
+VERSION="0.1.0"
+VERSION_ID=0.1.0
+PRETTY_NAME="Jonuk OS 0.1.0"
+HOME_URL="https://jonuk-os.dev"
+BUG_REPORT_URL="https://jonuk-os.dev/bugs"

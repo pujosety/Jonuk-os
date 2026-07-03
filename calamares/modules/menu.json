@@ -1,0 +1,10 @@
+{
+  "menu": [
+    {
+      "name": "Jonuk OS",
+      "directory": "jonukos",
+      "text": "Jonuk OS",
+      "passwd": "root"
+    }
+  ]
+}

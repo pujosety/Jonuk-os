@@ -1,0 +1,16 @@
+name: ISO Build
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      JONUK_ISO_UUID: 4e5e7a9a-bc12-4d01-9f30-abcd12345678
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build ISO
+        run: bash scripts/build-iso.sh

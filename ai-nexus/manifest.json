@@ -1,0 +1,18 @@
+{
+  "id": "jonuk.ai.intel",
+  "name": "Jonuk OS AI Nexus",
+  "slug": "ai-nexus",
+  "version": "0.1.0",
+  "profile": "nexus-profile.json",
+  "models": [
+    {
+      "id": "nexus-local-7b",
+      "policy": "local-only",
+      "runtime": "llama.cpp"
+    }
+  ],
+  "default-engine": "llama.cpp",
+  "telemetry": "opt-out-default",
+  "logs": "$HOME/.local/share/jonuk/ai-nexus/logs",
+  "models-dir": "$HOME/.local/share/jonuk/ai-nexus/models"
+}

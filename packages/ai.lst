@@ -1,0 +1,12 @@
+python3-pytorch
+python3-torchvision
+python3-transformers
+python3-accelerate
+python3-sentencepiece
+python3-opencv-python
+tesseract-ocr
+espeak-ng
+libespeak-ng1
+portaudio19-libs
+ffmpeg
+python3-pip

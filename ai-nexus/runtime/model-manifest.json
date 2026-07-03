@@ -1,0 +1,10 @@
+{
+  "id": "nexus-local-7b",
+  "policy": "local-only",
+  "mirror": "pending-operator-approval",
+  "license": "pending",
+  "runtime": "llama.cpp",
+  "files": [
+    "nexus-local-7b.bin"
+  ]
+}

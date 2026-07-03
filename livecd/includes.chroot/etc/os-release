@@ -1,0 +1,12 @@
+ID=jonukos
+NAME="Jonuk OS"
+VERSION="0.1.0"
+VERSION_ID=0.1.0
+PRETTY_NAME="Jonuk OS 0.1.0"
+HOME_URL="https://jonuk-os.dev"
+SUPPORT_URL="https://jonuk-os.dev/support"
+BUG_REPORT_URL="https://jonuk-os.dev/bugs"
+PRIVACY_POLICY_URL="https://jonuk-os.dev/privacy"
+BUILD_ID=2026.07.03
+DISTRIB_CODENAME=jammy
+DISTRIB_DESCRIPTION="Jonuk OS 0.1.0"

@@ -1,0 +1,69 @@
+---
+- style: |-
+    QWidget {
+      background-color: #0f0f12;
+      color: #ffffff;
+      font-family: "Segoe UI", "Noto Sans", sans-serif;
+    }
+    QToolBar, QStatusBar {
+      background-color: #141418;
+      border: 1px solid #1f1f26;
+    }
+    QPushButton {
+      background-color: #1f1f28;
+      color: #ffffff;
+      border: 1px solid #3a3a55;
+      border-radius: 8px;
+      padding: 6px 16px;
+    }
+    QPushButton:hover {
+      background-color: #2a2a3f;
+    }
+    QProgressBar {
+      border: 1px solid #1f1f26;
+      border-radius: 6px;
+      background-color: #141418;
+      text-align: center;
+      color: #ffffff;
+    }
+    QProgressBar::chunk {
+      background-color: #6ee7ff;
+      border-radius: 6px;
+    }
+    QTabWidget::pane {
+      background-color: #141418;
+      border: 1px solid #1f1f26;
+      border-radius: 8px;
+    }
+    QLineEdit, QTextEdit, QPlainTextEdit {
+      background-color: #141418;
+      border: 1px solid #1f1f26;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 4px 8px;
+    }
+    QComboBox, QSpinBox {
+      background-color: #141418;
+      border: 1px solid #1f1f26;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 4px 8px;
+    }
+    QGroupBox {
+      border: 1px solid #1f1f26;
+      border-radius: 8px;
+      margin-top: 14px;
+    }
+    QGroupBox::title {
+      subcontrol-origin: margin;
+      left: 10px;
+      padding: 0 4px 0 4px;
+      color: #cfd3ff;
+    }
+- images:
+    background: branding/calamares-bg.png
+    product: branding/calamares-logo.png
+    welcome: branding/calamares-logo.png
+- logo: branding/calamares-logo.png
+- productName: Jonuk OS
+- variantName: "0.1.0"

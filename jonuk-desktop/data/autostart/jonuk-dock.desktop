@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Jonuk Dock
+Exec=jonuk-dock
+Icon=jonuk-dock
+Terminal=false
+Type=Application
+Categories=Utility;
